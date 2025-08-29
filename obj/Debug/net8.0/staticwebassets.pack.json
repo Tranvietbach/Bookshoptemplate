@@ -1,0 +1,81 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\018f1e3a-065f-4fb6-a91b-4cc379d872ed.jpg",
+      "PackagePath": "staticwebassets\\images\\018f1e3a-065f-4fb6-a91b-4cc379d872ed.jpg"
+    },
+    {
+      "Id": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\15b6d3b0-0d2c-43af-8a15-48cfe9670a99.jpg",
+      "PackagePath": "staticwebassets\\images\\15b6d3b0-0d2c-43af-8a15-48cfe9670a99.jpg"
+    },
+    {
+      "Id": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\51916eca-87c6-498e-8777-38b4b85999fd.jpg",
+      "PackagePath": "staticwebassets\\images\\51916eca-87c6-498e-8777-38b4b85999fd.jpg"
+    },
+    {
+      "Id": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\5b2911f3-2783-4de1-aa05-120d88d6d7f7.jpg",
+      "PackagePath": "staticwebassets\\images\\5b2911f3-2783-4de1-aa05-120d88d6d7f7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\7550493c-e918-4b9e-a51c-4be28d63134e.jpg",
+      "PackagePath": "staticwebassets\\images\\7550493c-e918-4b9e-a51c-4be28d63134e.jpg"
+    },
+    {
+      "Id": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\a0691830-68ee-4f06-8da9-cd68d4a45030.jpg",
+      "PackagePath": "staticwebassets\\images\\a0691830-68ee-4f06-8da9-cd68d4a45030.jpg"
+    },
+    {
+      "Id": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\a1226f38-137d-44d4-ad50-64f5ff207cfe.gif",
+      "PackagePath": "staticwebassets\\images\\a1226f38-137d-44d4-ad50-64f5ff207cfe.gif"
+    },
+    {
+      "Id": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\aae530f5-6a7e-4f4a-b4de-b840f260a375.jpg",
+      "PackagePath": "staticwebassets\\images\\aae530f5-6a7e-4f4a-b4de-b840f260a375.jpg"
+    },
+    {
+      "Id": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\d0516b18-e511-40d4-905f-da8290f597cf.webp",
+      "PackagePath": "staticwebassets\\images\\d0516b18-e511-40d4-905f-da8290f597cf.webp"
+    },
+    {
+      "Id": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\e6eed9f8-c278-402a-b252-2e6fca4385ea.webp",
+      "PackagePath": "staticwebassets\\images\\e6eed9f8-c278-402a-b252-2e6fca4385ea.webp"
+    },
+    {
+      "Id": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\ecdd979f-aa83-4b71-a2f0-9fcb982b5f1e.jpg",
+      "PackagePath": "staticwebassets\\images\\ecdd979f-aa83-4b71-a2f0-9fcb982b5f1e.jpg"
+    },
+    {
+      "Id": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\uploads\\046f8356-620b-4b76-ae81-b75255192f87.webp",
+      "PackagePath": "staticwebassets\\uploads\\046f8356-620b-4b76-ae81-b75255192f87.webp"
+    },
+    {
+      "Id": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\uploads\\RobloxScreenShot20240331_185740719.png",
+      "PackagePath": "staticwebassets\\uploads\\RobloxScreenShot20240331_185740719.png"
+    },
+    {
+      "Id": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\uploads\\e8b223f3-6a0e-41ec-a7ee-4a2a70e57c7d.webp",
+      "PackagePath": "staticwebassets\\uploads\\e8b223f3-6a0e-41ec-a7ee-4a2a70e57c7d.webp"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.BookShopSqlServer.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.BookShopSqlServer.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.BookShopSqlServer.props",
+      "PackagePath": "build\\BookShopSqlServer.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.BookShopSqlServer.props",
+      "PackagePath": "buildMultiTargeting\\BookShopSqlServer.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.BookShopSqlServer.props",
+      "PackagePath": "buildTransitive\\BookShopSqlServer.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

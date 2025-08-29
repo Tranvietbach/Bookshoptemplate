@@ -1,0 +1,6 @@
+@BookShopSqlServer_HostAddress = http://localhost:5208
+
+GET {{BookShopSqlServer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

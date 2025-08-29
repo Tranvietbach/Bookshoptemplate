@@ -1,0 +1,1464 @@
+{
+  "Version": 1,
+  "Hash": "1AJmq+er0Lhrw03f+frL1V3e0baZ9F56R33GqhymCOU=",
+  "Source": "BookShopSqlServer",
+  "BasePath": "_content/BookShopSqlServer",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "BookShopSqlServer\\wwwroot",
+      "Source": "BookShopSqlServer",
+      "ContentRoot": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\",
+      "BasePath": "_content/BookShopSqlServer",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\018f1e3a-065f-4fb6-a91b-4cc379d872ed.jpg",
+      "SourceId": "BookShopSqlServer",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\",
+      "BasePath": "_content/BookShopSqlServer",
+      "RelativePath": "images/018f1e3a-065f-4fb6-a91b-4cc379d872ed#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "h8r0pw4frk",
+      "Integrity": "4cLCymdOx8lzFpwV5lPPjySzairDZ/Giq0Iw1gFcctQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\018f1e3a-065f-4fb6-a91b-4cc379d872ed.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\15b6d3b0-0d2c-43af-8a15-48cfe9670a99.jpg",
+      "SourceId": "BookShopSqlServer",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\",
+      "BasePath": "_content/BookShopSqlServer",
+      "RelativePath": "images/15b6d3b0-0d2c-43af-8a15-48cfe9670a99#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "h8r0pw4frk",
+      "Integrity": "4cLCymdOx8lzFpwV5lPPjySzairDZ/Giq0Iw1gFcctQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\15b6d3b0-0d2c-43af-8a15-48cfe9670a99.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\51916eca-87c6-498e-8777-38b4b85999fd.jpg",
+      "SourceId": "BookShopSqlServer",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\",
+      "BasePath": "_content/BookShopSqlServer",
+      "RelativePath": "images/51916eca-87c6-498e-8777-38b4b85999fd#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "k193tknl3m",
+      "Integrity": "iA3vZTNrwMk8a7BMsH2a1zz9sJjZc9wocIVtYWkOXYI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\51916eca-87c6-498e-8777-38b4b85999fd.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\5b2911f3-2783-4de1-aa05-120d88d6d7f7.jpg",
+      "SourceId": "BookShopSqlServer",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\",
+      "BasePath": "_content/BookShopSqlServer",
+      "RelativePath": "images/5b2911f3-2783-4de1-aa05-120d88d6d7f7#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "nv7cmg78g0",
+      "Integrity": "4zgCOHoJWjI11bRgSzXfaEsK7PPY1g8eFrk+Fk96YeI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\5b2911f3-2783-4de1-aa05-120d88d6d7f7.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\7550493c-e918-4b9e-a51c-4be28d63134e.jpg",
+      "SourceId": "BookShopSqlServer",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\",
+      "BasePath": "_content/BookShopSqlServer",
+      "RelativePath": "images/7550493c-e918-4b9e-a51c-4be28d63134e#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "h8r0pw4frk",
+      "Integrity": "4cLCymdOx8lzFpwV5lPPjySzairDZ/Giq0Iw1gFcctQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\7550493c-e918-4b9e-a51c-4be28d63134e.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\a0691830-68ee-4f06-8da9-cd68d4a45030.jpg",
+      "SourceId": "BookShopSqlServer",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\",
+      "BasePath": "_content/BookShopSqlServer",
+      "RelativePath": "images/a0691830-68ee-4f06-8da9-cd68d4a45030#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ftowtpphnd",
+      "Integrity": "XamBgSwI8Hy+I9EuOnwpSnDR5n1K4xob1nHBlqis4rU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\a0691830-68ee-4f06-8da9-cd68d4a45030.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\a1226f38-137d-44d4-ad50-64f5ff207cfe.gif",
+      "SourceId": "BookShopSqlServer",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\",
+      "BasePath": "_content/BookShopSqlServer",
+      "RelativePath": "images/a1226f38-137d-44d4-ad50-64f5ff207cfe#[.{fingerprint}]?.gif",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "h8r0pw4frk",
+      "Integrity": "4cLCymdOx8lzFpwV5lPPjySzairDZ/Giq0Iw1gFcctQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\a1226f38-137d-44d4-ad50-64f5ff207cfe.gif"
+    },
+    {
+      "Identity": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\aae530f5-6a7e-4f4a-b4de-b840f260a375.jpg",
+      "SourceId": "BookShopSqlServer",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\",
+      "BasePath": "_content/BookShopSqlServer",
+      "RelativePath": "images/aae530f5-6a7e-4f4a-b4de-b840f260a375#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ftowtpphnd",
+      "Integrity": "XamBgSwI8Hy+I9EuOnwpSnDR5n1K4xob1nHBlqis4rU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\aae530f5-6a7e-4f4a-b4de-b840f260a375.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\d0516b18-e511-40d4-905f-da8290f597cf.webp",
+      "SourceId": "BookShopSqlServer",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\",
+      "BasePath": "_content/BookShopSqlServer",
+      "RelativePath": "images/d0516b18-e511-40d4-905f-da8290f597cf#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ftowtpphnd",
+      "Integrity": "XamBgSwI8Hy+I9EuOnwpSnDR5n1K4xob1nHBlqis4rU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\d0516b18-e511-40d4-905f-da8290f597cf.webp"
+    },
+    {
+      "Identity": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\e6eed9f8-c278-402a-b252-2e6fca4385ea.webp",
+      "SourceId": "BookShopSqlServer",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\",
+      "BasePath": "_content/BookShopSqlServer",
+      "RelativePath": "images/e6eed9f8-c278-402a-b252-2e6fca4385ea#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ftowtpphnd",
+      "Integrity": "XamBgSwI8Hy+I9EuOnwpSnDR5n1K4xob1nHBlqis4rU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\e6eed9f8-c278-402a-b252-2e6fca4385ea.webp"
+    },
+    {
+      "Identity": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\ecdd979f-aa83-4b71-a2f0-9fcb982b5f1e.jpg",
+      "SourceId": "BookShopSqlServer",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\",
+      "BasePath": "_content/BookShopSqlServer",
+      "RelativePath": "images/ecdd979f-aa83-4b71-a2f0-9fcb982b5f1e#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "eh4zxpwon1",
+      "Integrity": "jjmMhAVKO8u3QIDQ0CTdkfBotZSm1dObOtw28w9puiU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\ecdd979f-aa83-4b71-a2f0-9fcb982b5f1e.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\uploads\\046f8356-620b-4b76-ae81-b75255192f87.webp",
+      "SourceId": "BookShopSqlServer",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\",
+      "BasePath": "_content/BookShopSqlServer",
+      "RelativePath": "uploads/046f8356-620b-4b76-ae81-b75255192f87#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ftowtpphnd",
+      "Integrity": "XamBgSwI8Hy+I9EuOnwpSnDR5n1K4xob1nHBlqis4rU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\046f8356-620b-4b76-ae81-b75255192f87.webp"
+    },
+    {
+      "Identity": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\uploads\\e8b223f3-6a0e-41ec-a7ee-4a2a70e57c7d.webp",
+      "SourceId": "BookShopSqlServer",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\",
+      "BasePath": "_content/BookShopSqlServer",
+      "RelativePath": "uploads/e8b223f3-6a0e-41ec-a7ee-4a2a70e57c7d#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ftowtpphnd",
+      "Integrity": "XamBgSwI8Hy+I9EuOnwpSnDR5n1K4xob1nHBlqis4rU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\e8b223f3-6a0e-41ec-a7ee-4a2a70e57c7d.webp"
+    },
+    {
+      "Identity": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\uploads\\RobloxScreenShot20240331_185740719.png",
+      "SourceId": "BookShopSqlServer",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\",
+      "BasePath": "_content/BookShopSqlServer",
+      "RelativePath": "uploads/RobloxScreenShot20240331_185740719#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "c7zktji3p7",
+      "Integrity": "yMdAjmFCHMiC6iOgcwF9T0TjeCUQ6E642fzcMuD+sNA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\RobloxScreenShot20240331_185740719.png"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "images/018f1e3a-065f-4fb6-a91b-4cc379d872ed.h8r0pw4frk.jpg",
+      "AssetFile": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\018f1e3a-065f-4fb6-a91b-4cc379d872ed.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "172302"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4cLCymdOx8lzFpwV5lPPjySzairDZ/Giq0Iw1gFcctQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Feb 2025 10:46:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "h8r0pw4frk"
+        },
+        {
+          "Name": "label",
+          "Value": "images/018f1e3a-065f-4fb6-a91b-4cc379d872ed.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-4cLCymdOx8lzFpwV5lPPjySzairDZ/Giq0Iw1gFcctQ="
+        }
+      ]
+    },
+    {
+      "Route": "images/018f1e3a-065f-4fb6-a91b-4cc379d872ed.jpg",
+      "AssetFile": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\018f1e3a-065f-4fb6-a91b-4cc379d872ed.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "172302"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4cLCymdOx8lzFpwV5lPPjySzairDZ/Giq0Iw1gFcctQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Feb 2025 10:46:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-4cLCymdOx8lzFpwV5lPPjySzairDZ/Giq0Iw1gFcctQ="
+        }
+      ]
+    },
+    {
+      "Route": "images/15b6d3b0-0d2c-43af-8a15-48cfe9670a99.h8r0pw4frk.jpg",
+      "AssetFile": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\15b6d3b0-0d2c-43af-8a15-48cfe9670a99.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "172302"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4cLCymdOx8lzFpwV5lPPjySzairDZ/Giq0Iw1gFcctQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Feb 2025 08:03:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "h8r0pw4frk"
+        },
+        {
+          "Name": "label",
+          "Value": "images/15b6d3b0-0d2c-43af-8a15-48cfe9670a99.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-4cLCymdOx8lzFpwV5lPPjySzairDZ/Giq0Iw1gFcctQ="
+        }
+      ]
+    },
+    {
+      "Route": "images/15b6d3b0-0d2c-43af-8a15-48cfe9670a99.jpg",
+      "AssetFile": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\15b6d3b0-0d2c-43af-8a15-48cfe9670a99.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "172302"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4cLCymdOx8lzFpwV5lPPjySzairDZ/Giq0Iw1gFcctQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Feb 2025 08:03:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-4cLCymdOx8lzFpwV5lPPjySzairDZ/Giq0Iw1gFcctQ="
+        }
+      ]
+    },
+    {
+      "Route": "images/51916eca-87c6-498e-8777-38b4b85999fd.jpg",
+      "AssetFile": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\51916eca-87c6-498e-8777-38b4b85999fd.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "31408"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iA3vZTNrwMk8a7BMsH2a1zz9sJjZc9wocIVtYWkOXYI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Feb 2025 08:03:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-iA3vZTNrwMk8a7BMsH2a1zz9sJjZc9wocIVtYWkOXYI="
+        }
+      ]
+    },
+    {
+      "Route": "images/51916eca-87c6-498e-8777-38b4b85999fd.k193tknl3m.jpg",
+      "AssetFile": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\51916eca-87c6-498e-8777-38b4b85999fd.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "31408"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iA3vZTNrwMk8a7BMsH2a1zz9sJjZc9wocIVtYWkOXYI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Feb 2025 08:03:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "k193tknl3m"
+        },
+        {
+          "Name": "label",
+          "Value": "images/51916eca-87c6-498e-8777-38b4b85999fd.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-iA3vZTNrwMk8a7BMsH2a1zz9sJjZc9wocIVtYWkOXYI="
+        }
+      ]
+    },
+    {
+      "Route": "images/5b2911f3-2783-4de1-aa05-120d88d6d7f7.jpg",
+      "AssetFile": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\5b2911f3-2783-4de1-aa05-120d88d6d7f7.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "110816"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4zgCOHoJWjI11bRgSzXfaEsK7PPY1g8eFrk+Fk96YeI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Feb 2025 09:40:50 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-4zgCOHoJWjI11bRgSzXfaEsK7PPY1g8eFrk+Fk96YeI="
+        }
+      ]
+    },
+    {
+      "Route": "images/5b2911f3-2783-4de1-aa05-120d88d6d7f7.nv7cmg78g0.jpg",
+      "AssetFile": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\5b2911f3-2783-4de1-aa05-120d88d6d7f7.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "110816"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4zgCOHoJWjI11bRgSzXfaEsK7PPY1g8eFrk+Fk96YeI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Feb 2025 09:40:50 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "nv7cmg78g0"
+        },
+        {
+          "Name": "label",
+          "Value": "images/5b2911f3-2783-4de1-aa05-120d88d6d7f7.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-4zgCOHoJWjI11bRgSzXfaEsK7PPY1g8eFrk+Fk96YeI="
+        }
+      ]
+    },
+    {
+      "Route": "images/7550493c-e918-4b9e-a51c-4be28d63134e.h8r0pw4frk.jpg",
+      "AssetFile": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\7550493c-e918-4b9e-a51c-4be28d63134e.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "172302"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4cLCymdOx8lzFpwV5lPPjySzairDZ/Giq0Iw1gFcctQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Feb 2025 10:36:21 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "h8r0pw4frk"
+        },
+        {
+          "Name": "label",
+          "Value": "images/7550493c-e918-4b9e-a51c-4be28d63134e.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-4cLCymdOx8lzFpwV5lPPjySzairDZ/Giq0Iw1gFcctQ="
+        }
+      ]
+    },
+    {
+      "Route": "images/7550493c-e918-4b9e-a51c-4be28d63134e.jpg",
+      "AssetFile": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\7550493c-e918-4b9e-a51c-4be28d63134e.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "172302"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4cLCymdOx8lzFpwV5lPPjySzairDZ/Giq0Iw1gFcctQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Feb 2025 10:36:21 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-4cLCymdOx8lzFpwV5lPPjySzairDZ/Giq0Iw1gFcctQ="
+        }
+      ]
+    },
+    {
+      "Route": "images/a0691830-68ee-4f06-8da9-cd68d4a45030.ftowtpphnd.jpg",
+      "AssetFile": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\a0691830-68ee-4f06-8da9-cd68d4a45030.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "261370"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XamBgSwI8Hy+I9EuOnwpSnDR5n1K4xob1nHBlqis4rU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Feb 2025 11:07:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ftowtpphnd"
+        },
+        {
+          "Name": "label",
+          "Value": "images/a0691830-68ee-4f06-8da9-cd68d4a45030.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-XamBgSwI8Hy+I9EuOnwpSnDR5n1K4xob1nHBlqis4rU="
+        }
+      ]
+    },
+    {
+      "Route": "images/a0691830-68ee-4f06-8da9-cd68d4a45030.jpg",
+      "AssetFile": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\a0691830-68ee-4f06-8da9-cd68d4a45030.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "261370"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XamBgSwI8Hy+I9EuOnwpSnDR5n1K4xob1nHBlqis4rU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Feb 2025 11:07:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-XamBgSwI8Hy+I9EuOnwpSnDR5n1K4xob1nHBlqis4rU="
+        }
+      ]
+    },
+    {
+      "Route": "images/a1226f38-137d-44d4-ad50-64f5ff207cfe.gif",
+      "AssetFile": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\a1226f38-137d-44d4-ad50-64f5ff207cfe.gif",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "172302"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/gif"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4cLCymdOx8lzFpwV5lPPjySzairDZ/Giq0Iw1gFcctQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Feb 2025 10:05:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-4cLCymdOx8lzFpwV5lPPjySzairDZ/Giq0Iw1gFcctQ="
+        }
+      ]
+    },
+    {
+      "Route": "images/a1226f38-137d-44d4-ad50-64f5ff207cfe.h8r0pw4frk.gif",
+      "AssetFile": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\a1226f38-137d-44d4-ad50-64f5ff207cfe.gif",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "172302"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/gif"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4cLCymdOx8lzFpwV5lPPjySzairDZ/Giq0Iw1gFcctQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Feb 2025 10:05:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "h8r0pw4frk"
+        },
+        {
+          "Name": "label",
+          "Value": "images/a1226f38-137d-44d4-ad50-64f5ff207cfe.gif"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-4cLCymdOx8lzFpwV5lPPjySzairDZ/Giq0Iw1gFcctQ="
+        }
+      ]
+    },
+    {
+      "Route": "images/aae530f5-6a7e-4f4a-b4de-b840f260a375.ftowtpphnd.jpg",
+      "AssetFile": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\aae530f5-6a7e-4f4a-b4de-b840f260a375.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "261370"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XamBgSwI8Hy+I9EuOnwpSnDR5n1K4xob1nHBlqis4rU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Feb 2025 11:07:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ftowtpphnd"
+        },
+        {
+          "Name": "label",
+          "Value": "images/aae530f5-6a7e-4f4a-b4de-b840f260a375.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-XamBgSwI8Hy+I9EuOnwpSnDR5n1K4xob1nHBlqis4rU="
+        }
+      ]
+    },
+    {
+      "Route": "images/aae530f5-6a7e-4f4a-b4de-b840f260a375.jpg",
+      "AssetFile": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\aae530f5-6a7e-4f4a-b4de-b840f260a375.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "261370"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XamBgSwI8Hy+I9EuOnwpSnDR5n1K4xob1nHBlqis4rU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Feb 2025 11:07:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-XamBgSwI8Hy+I9EuOnwpSnDR5n1K4xob1nHBlqis4rU="
+        }
+      ]
+    },
+    {
+      "Route": "images/d0516b18-e511-40d4-905f-da8290f597cf.ftowtpphnd.webp",
+      "AssetFile": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\d0516b18-e511-40d4-905f-da8290f597cf.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "261370"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XamBgSwI8Hy+I9EuOnwpSnDR5n1K4xob1nHBlqis4rU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 07 Feb 2025 03:32:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ftowtpphnd"
+        },
+        {
+          "Name": "label",
+          "Value": "images/d0516b18-e511-40d4-905f-da8290f597cf.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-XamBgSwI8Hy+I9EuOnwpSnDR5n1K4xob1nHBlqis4rU="
+        }
+      ]
+    },
+    {
+      "Route": "images/d0516b18-e511-40d4-905f-da8290f597cf.webp",
+      "AssetFile": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\d0516b18-e511-40d4-905f-da8290f597cf.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "261370"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XamBgSwI8Hy+I9EuOnwpSnDR5n1K4xob1nHBlqis4rU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 07 Feb 2025 03:32:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-XamBgSwI8Hy+I9EuOnwpSnDR5n1K4xob1nHBlqis4rU="
+        }
+      ]
+    },
+    {
+      "Route": "images/e6eed9f8-c278-402a-b252-2e6fca4385ea.ftowtpphnd.webp",
+      "AssetFile": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\e6eed9f8-c278-402a-b252-2e6fca4385ea.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "261370"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XamBgSwI8Hy+I9EuOnwpSnDR5n1K4xob1nHBlqis4rU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 07 Feb 2025 03:30:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ftowtpphnd"
+        },
+        {
+          "Name": "label",
+          "Value": "images/e6eed9f8-c278-402a-b252-2e6fca4385ea.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-XamBgSwI8Hy+I9EuOnwpSnDR5n1K4xob1nHBlqis4rU="
+        }
+      ]
+    },
+    {
+      "Route": "images/e6eed9f8-c278-402a-b252-2e6fca4385ea.webp",
+      "AssetFile": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\e6eed9f8-c278-402a-b252-2e6fca4385ea.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "261370"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XamBgSwI8Hy+I9EuOnwpSnDR5n1K4xob1nHBlqis4rU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 07 Feb 2025 03:30:57 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-XamBgSwI8Hy+I9EuOnwpSnDR5n1K4xob1nHBlqis4rU="
+        }
+      ]
+    },
+    {
+      "Route": "images/ecdd979f-aa83-4b71-a2f0-9fcb982b5f1e.eh4zxpwon1.jpg",
+      "AssetFile": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\ecdd979f-aa83-4b71-a2f0-9fcb982b5f1e.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "733485"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jjmMhAVKO8u3QIDQ0CTdkfBotZSm1dObOtw28w9puiU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Feb 2025 11:21:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "eh4zxpwon1"
+        },
+        {
+          "Name": "label",
+          "Value": "images/ecdd979f-aa83-4b71-a2f0-9fcb982b5f1e.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-jjmMhAVKO8u3QIDQ0CTdkfBotZSm1dObOtw28w9puiU="
+        }
+      ]
+    },
+    {
+      "Route": "images/ecdd979f-aa83-4b71-a2f0-9fcb982b5f1e.jpg",
+      "AssetFile": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\images\\ecdd979f-aa83-4b71-a2f0-9fcb982b5f1e.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "733485"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jjmMhAVKO8u3QIDQ0CTdkfBotZSm1dObOtw28w9puiU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Feb 2025 11:21:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-jjmMhAVKO8u3QIDQ0CTdkfBotZSm1dObOtw28w9puiU="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/046f8356-620b-4b76-ae81-b75255192f87.ftowtpphnd.webp",
+      "AssetFile": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\uploads\\046f8356-620b-4b76-ae81-b75255192f87.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "261370"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XamBgSwI8Hy+I9EuOnwpSnDR5n1K4xob1nHBlqis4rU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 07 Feb 2025 03:42:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ftowtpphnd"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/046f8356-620b-4b76-ae81-b75255192f87.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-XamBgSwI8Hy+I9EuOnwpSnDR5n1K4xob1nHBlqis4rU="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/046f8356-620b-4b76-ae81-b75255192f87.webp",
+      "AssetFile": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\uploads\\046f8356-620b-4b76-ae81-b75255192f87.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "261370"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XamBgSwI8Hy+I9EuOnwpSnDR5n1K4xob1nHBlqis4rU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 07 Feb 2025 03:42:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-XamBgSwI8Hy+I9EuOnwpSnDR5n1K4xob1nHBlqis4rU="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/e8b223f3-6a0e-41ec-a7ee-4a2a70e57c7d.ftowtpphnd.webp",
+      "AssetFile": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\uploads\\e8b223f3-6a0e-41ec-a7ee-4a2a70e57c7d.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "261370"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XamBgSwI8Hy+I9EuOnwpSnDR5n1K4xob1nHBlqis4rU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Feb 2025 06:56:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ftowtpphnd"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/e8b223f3-6a0e-41ec-a7ee-4a2a70e57c7d.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-XamBgSwI8Hy+I9EuOnwpSnDR5n1K4xob1nHBlqis4rU="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/e8b223f3-6a0e-41ec-a7ee-4a2a70e57c7d.webp",
+      "AssetFile": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\uploads\\e8b223f3-6a0e-41ec-a7ee-4a2a70e57c7d.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "261370"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XamBgSwI8Hy+I9EuOnwpSnDR5n1K4xob1nHBlqis4rU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 08 Feb 2025 06:56:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-XamBgSwI8Hy+I9EuOnwpSnDR5n1K4xob1nHBlqis4rU="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/RobloxScreenShot20240331_185740719.c7zktji3p7.png",
+      "AssetFile": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\uploads\\RobloxScreenShot20240331_185740719.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1052550"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"yMdAjmFCHMiC6iOgcwF9T0TjeCUQ6E642fzcMuD+sNA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 07 Feb 2025 03:06:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "c7zktji3p7"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/RobloxScreenShot20240331_185740719.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-yMdAjmFCHMiC6iOgcwF9T0TjeCUQ6E642fzcMuD+sNA="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/RobloxScreenShot20240331_185740719.png",
+      "AssetFile": "C:\\Users\\LAPTOP\\source\\repos\\BookShopSqlServer\\BookShopSqlServer\\wwwroot\\uploads\\RobloxScreenShot20240331_185740719.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1052550"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"yMdAjmFCHMiC6iOgcwF9T0TjeCUQ6E642fzcMuD+sNA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 07 Feb 2025 03:06:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-yMdAjmFCHMiC6iOgcwF9T0TjeCUQ6E642fzcMuD+sNA="
+        }
+      ]
+    }
+  ]
+}

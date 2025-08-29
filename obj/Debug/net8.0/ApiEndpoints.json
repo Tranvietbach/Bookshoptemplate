@@ -1,0 +1,357 @@
+[
+  {
+    "ContainingType": "PayPalController",
+    "Method": "CreatePayment",
+    "RelativePath": "api/paypal/create-payment",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "amount",
+        "Type": "System.Decimal",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PayPalController",
+    "Method": "ExecutePayment",
+    "RelativePath": "api/paypal/execute-payment",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "paymentId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "payerId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BookShopSqlServer.Controllers.WeatherForecastController",
+    "Method": "AddFav",
+    "RelativePath": "WeatherForecast/AddFav",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "queryParams",
+        "Type": "setfav",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BookShopSqlServer.Controllers.WeatherForecastController",
+    "Method": "DeleteTokensByUserId",
+    "RelativePath": "WeatherForecast/DeleteTokensByUserId",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BookShopSqlServer.Controllers.WeatherForecastController",
+    "Method": "GetUserInfoFromToken",
+    "RelativePath": "WeatherForecast/get-user-info",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "TokenRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BookShopSqlServer.Controllers.WeatherForecastController",
+    "Method": "GetAllFavProducts",
+    "RelativePath": "WeatherForecast/GetAllFavProducts",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "queryParams",
+        "Type": "TokenRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BookShopSqlServer.Controllers.WeatherForecastController",
+    "Method": "GetAllProducts",
+    "RelativePath": "WeatherForecast/GetAllProducts",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "queryParams",
+        "Type": "ProductQueryParams",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BookShopSqlServer.Controllers.WeatherForecastController",
+    "Method": "GetCategory",
+    "RelativePath": "WeatherForecast/GetCategory",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BookShopSqlServer.Controllers.WeatherForecastController",
+    "Method": "GetGroupedStates",
+    "RelativePath": "WeatherForecast/getgroupedstates",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BookShopSqlServer.Controllers.WeatherForecastController",
+    "Method": "getProductById",
+    "RelativePath": "WeatherForecast/getProductById",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "queryParams",
+        "Type": "getProductById",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BookShopSqlServer.Controllers.WeatherForecastController",
+    "Method": "Logout",
+    "RelativePath": "WeatherForecast/Logout",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "token",
+        "Type": "DeletetokenLogout",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BookShopSqlServer.Controllers.WeatherForecastController",
+    "Method": "RegisSendmail",
+    "RelativePath": "WeatherForecast/RegisSendmail",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "emailset",
+        "Type": "SendMailRegister",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BookShopSqlServer.Controllers.WeatherForecastController",
+    "Method": "Register",
+    "RelativePath": "WeatherForecast/registertoken",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "registertoken",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BookShopSqlServer.Controllers.WeatherForecastController",
+    "Method": "RevSendmail",
+    "RelativePath": "WeatherForecast/RevSendmail",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "emailset",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BookShopSqlServer.Controllers.WeatherForecastController",
+    "Method": "RomoveFav",
+    "RelativePath": "WeatherForecast/RomoveFav",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "queryParams",
+        "Type": "setfav",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BookShopSqlServer.Controllers.WeatherForecastController",
+    "Method": "SendMail",
+    "RelativePath": "WeatherForecast/sendmail",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ResetPasswordRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BookShopSqlServer.Controllers.WeatherForecastController",
+    "Method": "testpasswordhash",
+    "RelativePath": "WeatherForecast/testpasswordhash",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BookShopSqlServer.Controllers.WeatherForecastController",
+    "Method": "ddd",
+    "RelativePath": "WeatherForecast/UpdatePassword",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "updatePassword",
+        "Type": "UpdatePassword",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BookShopSqlServer.Controllers.WeatherForecastController",
+    "Method": "updateRet",
+    "RelativePath": "WeatherForecast/UpdatePasswordRetri",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "updatePassword",
+        "Type": "ResetRetri",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BookShopSqlServer.Controllers.WeatherForecastController",
+    "Method": "updateRetPass",
+    "RelativePath": "WeatherForecast/UpdatePasswordRetriPasses",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "updatePassword",
+        "Type": "RetriAccount",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BookShopSqlServer.Controllers.WeatherForecastController",
+    "Method": "UploadImage",
+    "RelativePath": "WeatherForecast/uploadimageinputcomment",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "fileComment",
+        "Type": "UploadImageInputComment",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BookShopSqlServer.Controllers.WeatherForecastController",
+    "Method": "VerifyPasswordAsync",
+    "RelativePath": "WeatherForecast/verifyPassword",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "LoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BookShopSqlServer.Controllers.WeatherForecastController",
+    "Method": "VerifyToken",
+    "RelativePath": "WeatherForecast/verifyToken",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "token",
+        "Type": "VerifyToken",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
